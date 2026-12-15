@@ -1,0 +1,44 @@
+/* Smart Canteen Food Waste Planner - Custom Dashboard Styles */
+
+@keyframes dashboardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dashboard-fade-in {
+  animation: dashboardFadeIn 0.22s ease-out;
+}
+
+/* Smooth transitions for interactive cards & controls */
+.canteen-card {
+  transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.canteen-card:hover {
+  box-shadow: 0 6px 18px -6px rgba(11, 31, 42, 0.08);
+}
+
+/* Clean Print Styles for Printable Reports */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0b1f2a !important;
+  }
+
+  aside,
+  button,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+}
